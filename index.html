@@ -3,33 +3,452 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hai Helper Landing Page</title>
+    <title>Hai Helper - Your NDIS Pocket Companion</title>
+    <meta name="description" content="Hai Helper is your NDIS pocket companion - an accessible app for managing NDIS budgets, tracking spending, planning supports, and getting AI guidance on NDIS rules. Built to WCAG 2.1 AAA standards.">
+    <meta name="keywords" content="NDIS, budget tracker, NDIS planner, disability support, accessibility, NDIS AI, budget management, goal tracking, invoice processing, WCAG">
+    <meta name="author" content="Sam Fair">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://landing.haihelper.com.au/">
+    <meta property="og:title" content="Hai Helper - Your NDIS Pocket Companion">
+    <meta property="og:description" content="Accessible NDIS budget management app. Track spending, plan supports, get AI guidance, and manage goals. Built to WCAG 2.1 AAA standards.">
+    <meta property="og:image" content="https://landing.haihelper.com.au/assets/images/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://landing.haihelper.com.au/">
+    <meta property="twitter:title" content="Hai Helper - Your NDIS Pocket Companion">
+    <meta property="twitter:description" content="Accessible NDIS budget management app. Track spending, plan supports, get AI guidance, and manage goals. Built to WCAG 2.1 AAA standards.">
+    <meta property="twitter:image" content="https://landing.haihelper.com.au/assets/images/og-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">
-                <h1>Hai Helper</h1>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/images/hai-helper-logo.svg" alt="Hai Helper" class="logo-nav">
             </div>
-        </nav>
-    </header>
-
-    <main>
-        <section class="hero">
-            <div class="container">
-                <h1>Sam_fair Hai Helper Landing Page</h1>
-                <p>Your AI assistant for everyday tasks</p>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#pricing" class="nav-link">Pricing</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link login-link">Login</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#get-started" class="nav-link cta-button">Get Started</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
             </div>
-        </section>
-    </main>
+        </div>
+    </nav>
 
-    <footer>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Hai Helper: Your <span class="gradient-text">NDIS Pocket Companion</span></h1>
+                    <p class="hero-description">Take control of your NDIS budget with confidence. Track spending, plan your supports, get AI guidance on NDIS rules, and manage your goals—all in one accessible app designed for NDIS participants.</p>
+                    <div class="hero-buttons">
+                        <a href="#get-started" class="btn btn-primary">Try It Free</a>
+                        <a href="#about" class="btn btn-secondary">How It Helps</a>
+                    </div>
+                    <div class="hero-features">
+                        <div class="feature-highlight">
+                            <i class="fas fa-calculator"></i>
+                            <span>Budget Tracking</span>
+                        </div>
+                        <div class="feature-highlight">
+                            <i class="fas fa-brain"></i>
+                            <span>NDIS AI Guide</span>
+                        </div>
+                        <div class="feature-highlight">
+                            <i class="fas fa-universal-access"></i>
+                            <span>Fully Accessible</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image">
+                        <div class="hero-logo">
+                            <img src="assets/images/hai-helper-logo.svg" alt="Hai Helper" class="logo-hero">
+                        </div>
+                        <div class="hero-badges">
+                            <div class="badge">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Budget Tracking</span>
+                            </div>
+                            <div class="badge">
+                                <i class="fas fa-robot"></i>
+                                <span>AI Guidance</span>
+                            </div>
+                            <div class="badge">
+                                <i class="fas fa-universal-access"></i>
+                                <span>Accessible</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
         <div class="container">
-            <p>&copy; 2024 Hai Helper. All rights reserved.</p>
+            <div class="section-header">
+                <h2 class="section-title">Everything You Need to Manage Your NDIS Plan</h2>
+                <p class="section-description">Built with accessibility at its core, Hai Helper makes NDIS budget management simple and stress-free</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Manual Budget Tracker</h3>
+                    <p>Keep track of your NDIS spending with easy-to-use budget tracking. See your quarterly and total budget at a glance with clear visual displays.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>NDIS AI Chatbot</h3>
+                    <p>Get instant guidance on NDIS rules and guidelines. Your personal AI assistant trained specifically on NDIS information is always available to help.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Budget Planner</h3>
+                    <p>Plan and allocate your NDIS funds across different supports like physiotherapy, transport, and other services to make the most of your budget.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-invoice"></i>
+                    </div>
+                    <h3>Invoice Upload & Extraction</h3>
+                    <p>Simply upload your invoices and let Hai Helper extract the important information automatically, making expense tracking effortless.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Personal Goal Tracking</h3>
+                    <p>Set and track your personal goals with milestone tracking. Export your progress to share with your support team or for plan reviews.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-universal-access"></i>
+                    </div>
+                    <h3>WCAG 2.1 AAA Accessible</h3>
+                    <p>Built to the highest accessibility standards with simple navigation, inclusive design, and full compatibility with assistive technologies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Affordable Plans for Everyone</h2>
+                <p class="section-description">Start free and upgrade when you're ready. All plans designed with NDIS participants in mind.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Free</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">0</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Basic budget tracking</li>
+                        <li><i class="fas fa-check"></i> 25 NDIS AI questions/month</li>
+                        <li><i class="fas fa-check"></i> Simple goal tracking</li>
+                        <li><i class="fas fa-check"></i> Email support</li>
+                        <li><i class="fas fa-times"></i> No invoice extraction</li>
+                    </ul>
+                    <a href="#get-started" class="btn btn-outline">Get Started Free</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">19</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited NDIS AI questions</li>
+                        <li><i class="fas fa-check"></i> Advanced budget planner</li>
+                        <li><i class="fas fa-check"></i> Invoice upload & extraction</li>
+                        <li><i class="fas fa-check"></i> Advanced goal tracking</li>
+                        <li><i class="fas fa-check"></i> Export capabilities</li>
+                    </ul>
+                    <a href="#get-started" class="btn btn-primary">Start 14-Day Trial</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">99</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Everything in Pro</li>
+                        <li><i class="fas fa-check"></i> Multi-plan management</li>
+                        <li><i class="fas fa-check"></i> Support team access</li>
+                        <li><i class="fas fa-check"></i> Custom reports & exports</li>
+                        <li><i class="fas fa-check"></i> Dedicated support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Contact Sales</a>
+                </div>
+            </div>
+            <div class="pricing-note">
+                <p><i class="fas fa-info-circle"></i> All plans include a 30-day money-back guarantee. No setup fees or hidden costs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="section-header">
+                        <h2 class="section-title">About Hai Helper</h2>
+                        <p class="section-description">Supporting independence and confidence for NDIS participants</p>
+                    </div>
+                    
+                    <div class="about-story">
+                        <h3>About Hai Helper</h3>
+                        <p>Hai aims to guide participants and those supporting them through the difficult and often confusing National Disability Insurance Scheme (NDIS) landscape. Hai is a personalised companion and assistant powered by AI integration built to simplify the challenges of NDIS budget management and funding use. It has been trained on NDIS documentation! It knows the NDIS, so you can focus on your needs.</p>
+                        
+                        <h3>Why I Created Hai Helper</h3>
+                        <p>My name is Sam, founder of Hai Helper. I have been a Physiotherapist with NDIS clients since 2019. I've fielded endless questions regarding fund use and system navigation from both clients and healthcare professionals, whilst simultaneously watching clients lose funds for care needs. I wanted to try and bridge that knowledge gap as intuitively as I could.</p>
+                        
+                        <h3>Our Mission</h3>
+                        <p>Every NDIS participant deserves to make the most of their funding without confusion or stress. Hai Helper bridges the knowledge gap between complex NDIS rules and real-world application, ensuring participants can focus on their goals rather than system navigation.</p>
+                    </div>
+                    
+                    <div class="about-values">
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i class="fas fa-universal-access"></i>
+                            </div>
+                            <div class="value-content">
+                                <h4>Accessibility First</h4>
+                                <p>Built from the ground up to work with assistive technologies and be easy for everyone to use.</p>
+                            </div>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="value-content">
+                                <h4>Always Supportive</h4>
+                                <p>Patient, understanding, and designed to boost your confidence, not replace your independence.</p>
+                            </div>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="value-content">
+                                <h4>Safe & Private</h4>
+                                <p>Your information is protected and never shared. We respect your privacy completely.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="about-image">
+                        <div class="team-highlight">
+                            <h4>Built by Sam Fair</h4>
+                            <p>Physiotherapist working with NDIS clients since 2019, passionate about bridging the knowledge gap in NDIS navigation.</p>
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA Section -->
+    <section class="cta" id="get-started">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Take Control of Your NDIS Budget Today</h2>
+                <p>Join NDIS participants who are already managing their budgets with confidence using Hai Helper's accessible tools.</p>
+                <div class="cta-buttons">
+                    <a href="mailto:hello@haihelper.com.au" class="btn btn-primary btn-large">Start Free Trial</a>
+                    <a href="#contact" class="btn btn-secondary btn-large">Talk to Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-description">Have questions or ready to get started? We'd love to hear from you.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email Us</h4>
+                            <p>hello@haihelper.com.au</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Website</h4>
+                            <p>landing.haihelper.com.au</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Australia</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/images/hai-helper-logo.svg" alt="Hai Helper" class="logo-footer">
+                    </div>
+                    <p>Your AI assistant for everyday tasks. Making technology accessible and helpful for everyone.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Bug Reports</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> hello@haihelper.com.au</p>
+                        <p><i class="fas fa-globe"></i> landing.haihelper.com.au</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Australia</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Hai Helper. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
         </div>
     </footer>
 
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
     <script src="assets/js/main.js"></script>
 </body>
 </html>
